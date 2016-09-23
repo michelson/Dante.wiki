@@ -17,7 +17,7 @@ Here is a simple example in ruby:
   end
 ```
 
-+ upload_url: default: /uploads.json
-+ upload_callback default: empty, allows optional way to handle the server response when image is uploaded This is useful when you don't have control on the backend response.
-+ image_delete_callback: default: none, returns the image data before deletion. use this if you want to destroy image from the server.
-+ image_caption_placeholder default: "Type caption for image (optional)"
++ `upload_url`: default: /uploads.json
++ `upload_callback` default: empty, allows optional way to handle the server response when image is uploaded This is useful when you don't have control on the backend response.
++ `image_delete_callback`: default: none, returns the image data before deletion. use this if you want to destroy image from the server.
++ `image_caption_placeholder` default: "Type caption for image (optional)"

@@ -30,3 +30,5 @@ To display the content from the editor within a view,
 ```html
   <%= @story.content.html_safe %>
 ```
+
+thanks to @piratebroadcast for this entry!

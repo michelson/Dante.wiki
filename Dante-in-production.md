@@ -1,7 +1,11 @@
 ## Dante in production
 
 + https://www.bameslog.com
-+ http://vadb.org
++ https://vadb.org
++ https://chaskiq.io
++ https://proseflow.io
++ https://rauversion.io
++ https://helpcenter.io/
 
 
 add yours
